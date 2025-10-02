@@ -1,0 +1,28 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+
+# Next.js
+.next/
+out/
+
+# TypeScript
+dist/
+build/
+
+# logs
+logs
+*.log
+
+# IDE
+.vscode/
+.DS_Store
+
+# backend specific
+data/favorites.json
+
+# local OS
+*.swp
